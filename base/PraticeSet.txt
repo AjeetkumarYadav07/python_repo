@@ -1,0 +1,45 @@
+#  Pratice sheet
+
+Write Twinkle winkle little star poem 
+1. write a pragram to print Twinkle twinkle little star poem in python .
+2. Use REPL and print the table of 5 using it.
+3. Install an exernal module and use it to perfomr and operation of your interset .
+4. Write a python pragram to print the contesnt of directory using the os module.
+5. Lable the pragram written in problem 4 with comments.
+
+#Pratice sheet 2
+Task 1 — Even Numbers
+Task 2 — Function and Return Sum
+Task 3 — Dictionary and Return
+task 4   Using list comprehension, create a new list: and Square Numbers
+Task 5 - Average of Two Sums 
+Task 6 - Print the Types fo User input 
+
+
+#Pratice sheet 3
+Task 1 — Write funtion to return good afternoon with name   -> (we can use f (string))
+Task 2 — letter = ''' Dear <|Name|>,
+             Your are Selected
+             <|Date|>
+            '''                   (we will use the .replace)
+Task 1 — Even Numbers
+Task 1 — Even Numbers
+
+#Pratice sheet 4
+Task 1 — Write program to list of seven fruits given by user
+Task 2 — Program to accept the marks of student and display in sorted manner
+Task 3 — Write a Pragram to sum of list of 4 numbers
+
+
+
+#Pratice sheet 5
+Task 1 — Write a program to create a dictionary of Hindi words with vaues their 
+  English translation. Provide user with an option to look it up!
+Task 2 — Program to input eight numbers from the user and display all the unique numbers(once) 
+Task 3 — Can we have a set with 18(int) and "18" (str) as a value in it?  
+
+
+#Pratice sheet 6
+Task 1 — Program to find the greatest of four numbers entered by the user. 
+Task 1 —  
+Task 1 — Even Numbers  
